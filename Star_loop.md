@@ -28,3 +28,13 @@ STAR alignments find many downstream uses, but particularly they are useful for 
       --WASP | -W) 
             Run WASP with the default VCF
 ```
+
+## Defaults
+```
+AlignmentOutDefault=~/StarAlignments/ 
+IndexDirectoryDefault=~/starIndex/ 
+RunIndexDefault=False 
+RunWASPDefault=False
+ThreadsDefault=6
+VCFfileDefault=~/Data/SNPdata/chr1-22.vcf.gz
+```
