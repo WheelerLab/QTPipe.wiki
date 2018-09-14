@@ -11,6 +11,8 @@ STAR alignments find many downstream uses, but particularly they are useful for 
 These three options pertain only to STAR's indexing process. To align samples, STAR requires that an index be created for a given genome file. This process needs only happen once and will output into the directory specified by `--indexdir`. As this process takes a rather long time, by default it is assumed that the index has already been created and its location should be specified using the `--indexdir` option. To run the indexing process prior to performing alignment the user should supply the `--runindex` option with no arguments and `--genomefasta` with the location of the genome file as its argument.
 
 * **--samplelist and the list format**
+To loop over multiple sample files, this script requires 
+
 
 * **--VCF and --WASP**
 Together these options are meant to activate the WASP output mode implemented in STAR. This is a reimplementation of the original WASP algorithm that tags individual reads within the fastq file in order to identify allele specific biases. However due to errors within the testing VCF file the utility cannot currently be verified so it is not recommended that these are used.
