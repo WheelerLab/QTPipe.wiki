@@ -5,6 +5,15 @@ Please note that for each sample, this script does not check to see if alignment
 ## Usage
 STAR alignments find many downstream uses, but particularly they are useful for downstream analysis by leafcutter which calculates intron excision ratios of splicing events. STAR alignment must be used for this purpose as opposed to a pseudoalignment software such as Salmon or Kallisto as leafcutter requires an accurate CIGAR string explaining how the read aligned to the genome. STAR produces such a string while Salmon and Kallisto do not. This facet must be considered when choosing what software to run for eqtl or sqtl analysis.
 
+## Important Options
+
+* **--indexdir, --runindex, and --genomefasta**  
+These three options pertain only to STAR's indexing process. To align samples, STAR requires that an index be created for a given genome file. This process needs only happen once and will output into the directory specified by `--indexdir`. As this process takes a rather long time, by default it is assumed that the index has already been created and its location should be specified using the `--indexdir` option. To run the indexing process prior to performing alignment the user should supply the `--runindex` option with no arguments and `--genomefasta` with the location of the genome file as its argument.
+
+* **--samplelist and the list format**
+
+* **--VCF and --WASP**
+Together these options are meant to activate the WASP output mode implemented in STAR. This is a reimplementation of the original WASP algorithm that tags individual reads within the fastq file in order to identify allele specific biases. However due to errors within the testing VCF file the utility cannot currently be verified so it is not recommended that these are used.
 ## Complete Options
 ```
       -a | --annotation) 
@@ -14,7 +23,7 @@ STAR alignments find many downstream uses, but particularly they are useful for 
       -i | --inputdirectory) 
             directory containing the fastq files to be processed
       --indexdir) 
-            when supplied alone, indexing has been run, and points to the index directory. When supplied with -ri, serves as output directory for indexing.
+            when supplied alone, indexing has been run, and points to the index directory. When supplied with --runindex, serves as output directory for indexing.
       -o | --outputdirectory) 
             directory where you'd like to send all your alignments
       --runindex) 
