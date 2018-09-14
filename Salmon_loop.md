@@ -2,7 +2,7 @@
 
 ## Important Options
 
-##All options 
+## All options 
 
 ```
       -a | --annotation) 
