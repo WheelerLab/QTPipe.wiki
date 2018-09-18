@@ -15,7 +15,7 @@ Salmon_Parser.R does as it sounds and parses the output of quantification done b
 * Separates genes by chromosome
 * Creates gene location files corresponding to each chromosome
 
-The final output will be 
+The final output will be 22 files corresponding to gene expression per chromosome and 22 files corresponding to gene location per chromosome.
 ## All options 
 
 ```
