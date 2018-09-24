@@ -1,9 +1,7 @@
-The RNA sequence analysis pipeline is meant to perform analysis on high volumes of RNA-seq data. It performs a full suite of analysis for users and automates the usage of multiple software for ease of use. The pipeline is capable of performing the following analyses with the listed software:
+## About
+The purpose of this pipeline is to aid in the analysis of QTLs in the context of RNA-seq studies. Many softwares of relatively lightweight exist for this purpose, however, the majority are highly specialized to one particular task and many have outputs not suited for immediate use. While it is relatively trivial to run, parse and pipe the outputs of one software to another, it is similarly tedious to do so, especially in data sets of high volume. As such this pipeline consists of a handful of scripts, the purposes of which are to 1) loop software analysis over a large number of subjects and 2) to appropriately parse the outputs of one software for use in another. The flow of analysis is highly predictable, with a moderate level of flexibility for user preferences.
 
-* Raw sequence quality analysis with FASTQC
-* Sequence Alignment with STAR
-* Splicing quantification with Leafcutter
-* Transcript gene quantification with Salmon
-* eQTL identification with MatrixEQTL
-
-Currently only eQTL analysis has been found to be possible. Strategies for sQTL analysis are being tested including the inclusion of WASP for filtering of allelic biases.
+## Workflow
+1. Sequence Alignment
+2. Quantification
+3. QTL analysis
