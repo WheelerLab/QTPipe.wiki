@@ -12,7 +12,8 @@ Salmon is capable of performing a lightweight alignment prior to quantification 
 
 * **-a or --annotation**
 An annotation file is required for two purposes. 1) It is necessary to produce the quant.genes.sf file that contains gene expression data. 2) The .sf files do not contain gene location information needed by matrixEQTL. Part of the parsing done by Salmon_Parser.R is to separate genes by chromosome and create gene location files.
-
+* **--single-end**
+Must be used if reads are single-end. Otherwise reads are assumed to be paired-end which will throw an error if this is false.
 ## Salmon_Parser.R
 
 Salmon_Parser.R does as it sounds and parses the output of quantification done by Salmon to a format usable by MatrixEQTL. Salmon performs the following operations:
@@ -44,6 +45,8 @@ The final output will be 22 files corresponding to gene expression per chromosom
 	  Only supplied if indexing has not been run. May be supplied with -id to name output directory. Must be supplied with -g genome files path (Right now only accepts 1 genome file).
       -s | --samplelist) 
 	  full path to the list of samples you would like to process. See above for formatting of sample list.
+      --single-end) 
+	  Necessary flag if reads are single end. Default is otherwise paired-end.
       -t | --transcript)
 	  full path to the reference transcript file.
       -v | --variancethreshold) 
