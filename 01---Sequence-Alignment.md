@@ -13,5 +13,8 @@ Alignments with STAR have very high fidelity to their reference file. The requir
 
 **Example** 
 ```
+# If paired end
 ./star_loop -g $PATH/$TO/genome.fa -s $PATH/$TO/sample_list.txt --inputdirectory $PATH/$TO/fastqdirectory/  -a $PATH/$TO/annotations.gencode.gtf --runindex
+# If single end
+./star_loop -g $PATH/$TO/genome.fa -s $PATH/$TO/sample_list.txt --inputdirectory $PATH/$TO/fastqdirectory/  -a $PATH/$TO/annotations.gencode.gtf --runindex --single-end
 ```
