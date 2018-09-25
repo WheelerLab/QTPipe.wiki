@@ -5,7 +5,10 @@ Alignment with salmon is relatively fast and accurate, however it only performs 
 
 **Example**
 ```
+# If paired end
 ./salmon_loop -t $PATH/$TO/transcriptome.fa --runindex -f $PATH/$TO/fastqdirectory/ -a $PATH/$TO/annotations.gencode.gtf -s $PATH/$TO/sample_list.txt
+# If single end
+./salmon_loop -t $PATH/$TO/transcriptome.fa --runindex -f $PATH/$TO/fastqdirectory/ -a $PATH/$TO/annotations.gencode.gtf -s $PATH/$TO/sample_list.txt --single-end
 ```
 
 ## Alignment with star_loop
@@ -13,8 +16,5 @@ Alignments with STAR have very high fidelity to their reference file. The requir
 
 **Example** 
 ```
-# If paired end
 ./star_loop -g $PATH/$TO/genome.fa -s $PATH/$TO/sample_list.txt --inputdirectory $PATH/$TO/fastqdirectory/  -a $PATH/$TO/annotations.gencode.gtf --runindex
-# If single end
-./star_loop -g $PATH/$TO/genome.fa -s $PATH/$TO/sample_list.txt --inputdirectory $PATH/$TO/fastqdirectory/  -a $PATH/$TO/annotations.gencode.gtf --runindex --single-end
 ```
