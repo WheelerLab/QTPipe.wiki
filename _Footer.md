@@ -14,5 +14,5 @@ The sample list follows a fairly simple format.
 ## Automatic name translation
 Often times the sample names that fastq files are tagged with differ from how they need to be presented downstream. For example, genotype files may contain unique identifiers that differ from the fastq file names. With this in mind it is possible to introduce different names for your samples early on in the pipeline. To do this users can optionally introduce a second column of sample names to the sample list. The first column will still identify the correct input sample and outputs will simply be renamed to match the corresponding name in the second column. This name translation step will only take place during alignment steps. As such if users need to translate names they should do this right from the beginning Users only need to make this list once and it will not interfere with analysis downstream.
 
-##Generating the sample list
+## Generating the sample list
 an easy and quick way to generate the sample list is using the unix command `ls | cut -f 1 -d <delimeter> > sample_list.txt`. This will cut file names into chunks that can be easily selected by the user. Please see the cut manual page for more details 
