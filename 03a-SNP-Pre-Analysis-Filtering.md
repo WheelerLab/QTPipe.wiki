@@ -2,7 +2,7 @@ Prior to complete analysis with MatrixEQTL and sQTLseekeR users must create snp 
 
 1. Subset the snp file to only contain your sample population.
 2. Ensure that the order of all samples matches between expression files and genotype files
-3. Remove and snps that do not show a change in genotype across the subset
+3. Remove any snps that do not show a change in genotype across the subset
 
 You'll notice that this does not remove any individuals who have not been genotyped from quantification files. It is assumed and necessary that samples that are ungenotyped have already been removed and that this is reflected in the total_population quantification files.
 
