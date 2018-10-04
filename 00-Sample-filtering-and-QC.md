@@ -1,9 +1,9 @@
 As with any analysis the first true step is to perform quality control. FastQC is a well documented tool that is used to a evaluate a variety of statistics relevant to sequence quality. Filtering and trimming based on these statistics is currently up to user discretion and is assumed to have been completed before starting this pipeline. 
 
 ## Concordance with genotype files
-Additionally it is strongly recommended that sample names within the genotype files are the same as the sample tag of your starting files. If names differ then names should be changed or a translation column should be introduced as mentioned in the List Samples format. It is up to users to determine the name translation.
+It is strongly recommended that sample names within the genotype files are the same as the sample tag of your starting files. If names differ then names should be changed or a translation column should be introduced as mentioned in the List Samples format. It is up to users to determine the name translation.
 
-It strongly recommended that users remove any sample that is not genotyped now instead of later, if performing any kind of QTL analysis. To this end users can use the `sample_filtering.R` script. Given a genotype file in matrix eqtl format and a sample list, the script removes any samples from the list that are not contained in the header of the genotype file.
+Additionally It is strongly recommended that users remove any sample that is not genotyped now instead of later, if performing any kind of QTL analysis. To this end users can use the `sample_filtering.R` script. Given a genotype file in matrix eqtl format and a sample list, the script removes any samples from the list that are not contained in the header of the genotype file.
 
 ```
 Rscript sample_filtering.R --samplelist path/to/sample_list.txt --snpgenotype path/to/SNPGenotype.txt.gz --outputdir /home/user/
