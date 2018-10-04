@@ -1,6 +1,6 @@
-Prior to running matrixEQTL it is good practice to perform a formatting check. Between our snp and expression files we must:
+Often times genotype files (like the ones generated earlier by vcf_to_matrix.py) contain more individuals than exist in our sample population or may be ordered differently. Prior to running matrixEQTL it is good practice to perform a formatting check. Between our snp and expression files we must:
 
-1. Subset the snp file to only contain your sample population.
+1. Subset the snp file to only contain the sample population.
 2. Ensure that the order of all samples matches between expression files and genotype files
 3. Remove any snps that do not show a change in genotype across the subset
 
