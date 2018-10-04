@@ -5,7 +5,7 @@ Since the main analysis of this pipeline is to run matrix eqtl genotypes files s
 
 ## Parsing from VCF format
 
-The pipeline pipeline has a script to parse directly from vcf format. Using the script `vcf_to_matrix.py` users can directly generate the `SNPGenotypes.txt.gz` and the `SNPLoc.txt.gz` files. By default it makes these files in the current directory.
+The pipeline pipeline has a script to parse directly from vcf format. Using the script `vcf_to_matrix.py` users can directly generate the `SNPGenotypes.txt.gz` and the `SNPLoc.txt.gz` files. By default it makes these files in your home directory.
 
 ```
 python3 vcf_to_matrix.py --VCF genotypes.vcf --outputdir /home/user/
