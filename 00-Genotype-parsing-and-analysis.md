@@ -1,0 +1,1 @@
+For greatest ease of use it is best that users parse their genotype files into matrix eqtl format first in the pipeline. Many features of this pipeline have been implemented with this in mind, so while it is not completely necessary to do so it will be significantly easier filter and parse files downstream.
