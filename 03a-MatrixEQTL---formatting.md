@@ -1,4 +1,4 @@
-Prior to complete analysis with MatrixEQTL and sQTLseekeR users must create snp files containing the sample genotype as well as the snp location. The samples in these files must be in the same sample order as within the outputs of salmon_loop. Additionally, it is necessary to remove any snps that do not demonstrate genotype change among samples. All told SNP prefiltering is meant to accomplish the following:
+Prior to running matrixEQTL it is good practice to perform a formatting check. Between our snp and expression files we must:
 
 1. Subset the snp file to only contain your sample population.
 2. Ensure that the order of all samples matches between expression files and genotype files
@@ -6,4 +6,8 @@ Prior to complete analysis with MatrixEQTL and sQTLseekeR users must create snp 
 
 You'll notice that this does not remove any individuals who have not been genotyped from quantification files. It is assumed and necessary that samples that are ungenotyped have already been removed and that this is reflected in the total_population quantification files.
 
-## Pre filtering for MatrixEQTL format
+Expression files for MatrixEQTL should already be properly formatted. In order to check that genotype files match these expression files run the `SNP_subset.R` script like so:
+
+```
+Rscript SNP_subset.R --samplelist Path/to/sample_list.txt --snpgenotype Path/to/SNPGenotypes.txt.gz --snplocation Path/to/SNPLoc.txt.gz --outputdir out --tag example_label
+```
