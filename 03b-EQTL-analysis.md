@@ -1,0 +1,1 @@
+Once all the files have been placed in the correct format you can easily run eQTL analysis with the matrix eqtl script. This is a lightweight wrapper that implements the original MEQTL analysis strategy for cis/trans QTLs.
