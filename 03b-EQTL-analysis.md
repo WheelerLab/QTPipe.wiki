@@ -1,5 +1,4 @@
-Once all the files have been placed in the correct format you can easily run eQTL analysis with the matrix eqtl script. This is a lightweight wrapper that implements the original MEQTL analysis strategy for cis/trans QTLs. The script is currently only capable on one set of files at a time, meaning that if experimental data is split by chromosome it must be run 22 times for each autosome. 
-
+Once all the files have been placed in the correct format you can easily run eQTL analysis with the matrix eqtl script. This is a lightweight wrapper that implements the original MEQTL analysis strategy for cis/trans QTLs. The script is currently only capable on one set of files at a time, meaning that if experimental data is split by chromosome it must be run 22 times for each autosome. Please see MatrixEQTL page for complete options
 **Minimum example for CLI**
 ```
 #Running on one chromosome
