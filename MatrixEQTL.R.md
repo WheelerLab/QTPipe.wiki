@@ -29,5 +29,5 @@ The bulk of this script consists of the MatrixEQTL package while the remainder i
 
 By default the script outputs in the current working directory.
 default for cis maximum distance: 1e6 bp
-default threshold to write cis: pval <= 2e-2
-default threshold to write trans: pval <= 1e-2
+default threshold to write cis: pval <= 1
+default threshold to write trans: pval <= 0
