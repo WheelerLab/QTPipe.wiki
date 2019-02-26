@@ -19,11 +19,11 @@ The bulk of this script consists of the MatrixEQTL package while the remainder i
       -o or --outputdir
           what directory would you like to output in
       --cis
-          significance threshold to write out cis eQTLs. Default is 2e-2.
+          significance threshold to write out cis eQTLs. Default is 1.
       --cov
           file path to covariates file for MEQTL
       --trans
-          Significance threshold to write out trans eQTLS. Default is 1e-2.
+          Significance threshold to write out trans eQTLS. Default is 0.
       --window
           window to consider snps to be cis in. Any snp-gene pair found within the window will be considerd cis acting. Default is 1e6.
 ```
