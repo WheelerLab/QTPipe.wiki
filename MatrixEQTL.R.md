@@ -20,6 +20,8 @@ The bulk of this script consists of the MatrixEQTL package while the remainder i
           what directory would you like to output in
       --cis
           significance threshold to write out cis eQTLs. Default is 2e-2.
+      --cov
+          file path to covariates file for MEQTL
       --trans
           Significance threshold to write out trans eQTLS. Default is 1e-2.
       --window
